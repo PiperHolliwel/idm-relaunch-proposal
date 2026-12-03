@@ -148,6 +148,20 @@ h3.sub { margin-top: 2.75rem; }
 .procon > div { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.5rem; }
 .procon ul { margin: 0; padding-left: 1.125rem; color: var(--muted); }
 
+/* brand */
+.brand { background: #1D4F67; color: #ffffff; }
+.brand .kicker { color: #FF914D; }
+.brand .section-lead { color: #d3e1e8; }
+.brand h3.sub { color: #ffffff; }
+.ps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; margin-top: 2rem; }
+.ps div { background: #ffffff; color: var(--ink); border-top: 0.5rem solid var(--c); padding: 1rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.ps b { font-size: 1rem; }
+.ps span { font-size: 0.875rem; color: var(--muted); }
+.brand-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; }
+.brand-list li { border-left: 0.2rem solid #FF914D; padding-left: 1rem; color: #d3e1e8; }
+.brand-list b { color: #ffffff; display: block; margin-bottom: 0.2rem; }
+.brand-note { margin-top: 2rem; color: #d3e1e8; font-size: 0.9375rem; }
+
 /* questions, assumptions */
 .questions { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 0.75rem; max-width: 52rem; }
 .questions li { background: var(--paper); border: 1px solid var(--line); border-left: 0.3rem solid var(--accent); border-radius: 0.5rem; padding: 1rem 1.25rem; font-weight: 550; }
@@ -161,6 +175,8 @@ h3.sub { margin-top: 2.75rem; }
 /* responsive */
 @media (max-width: 60rem) {
   .topnav { display: none; }
+  .ps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-list { grid-template-columns: 1fr; }
   .topbar-in .btn { margin-left: auto; }
   .cards { grid-template-columns: repeat(2, 1fr); }
 }
@@ -190,6 +206,10 @@ h3.sub { margin-top: 2.75rem; }
   .price-card:hover { transform: none; box-shadow: none; }
   h2, h3 { break-after: avoid; }
   #editor, #custom { break-before: page; }
+  .brand { break-inside: avoid; }
+  .brand { padding: 1.5rem 1rem; }
+  .ps { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+  .brand-list { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
   .cards { grid-template-columns: repeat(4, 1fr) !important; }
   .price-cards { grid-template-columns: repeat(3, 1fr) !important; }
   .host-cards, .procon, .checklist { grid-template-columns: repeat(2, 1fr) !important; }
