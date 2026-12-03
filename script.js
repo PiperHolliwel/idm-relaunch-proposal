@@ -3,6 +3,7 @@
   if (!slider) return;
   var slides = slider.querySelectorAll(".slide");
   var dots = slider.querySelectorAll(".dot");
+  var count = slider.querySelector("[data-count]");
   var current = 0;
 
   function show(i) {
@@ -12,6 +13,7 @@
       d.classList.toggle("is-active", n === current);
       d.setAttribute("aria-selected", n === current ? "true" : "false");
     });
+    if (count) count.textContent = (current + 1) + " / " + slides.length;
   }
 
   slider.querySelector("[data-prev]").addEventListener("click", function () { show(current - 1); });
